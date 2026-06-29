@@ -1,0 +1,140 @@
+/* =========================
+   Tablets
+========================= */
+
+@media (max-width:992px){
+
+header{
+    padding:20px 5%;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding:150px 5% 80px;
+}
+
+.left{
+    width:100%;
+}
+
+.right{
+    width:100%;
+    margin-top:50px;
+}
+
+.right img{
+    width:280px;
+}
+
+.buttons{
+    justify-content:center;
+}
+
+.social{
+    text-align:center;
+}
+
+.skills,
+.projects{
+    padding:80px 5%;
+}
+
+.skill-box,
+.project-container{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width:768px){
+
+header{
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+}
+
+.logo{
+    margin-bottom:20px;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.left h1{
+    font-size:40px;
+}
+
+.left h2{
+    font-size:28px;
+}
+
+.left h3{
+    font-size:22px;
+}
+
+.left p{
+    font-size:16px;
+}
+
+.buttons{
+    flex-direction:column;
+}
+
+.btn,
+.btn2{
+    width:220px;
+    margin:auto;
+}
+
+.skill-box{
+    grid-template-columns:1fr;
+}
+
+.project-container{
+    grid-template-columns:1fr;
+}
+
+footer{
+    padding:30px;
+}
+
+}
+
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width:480px){
+
+.left h1{
+    font-size:32px;
+}
+
+.left h2{
+    font-size:22px;
+}
+
+.right img{
+    width:220px;
+}
+
+.card{
+    padding:25px;
+}
+
+.project-card{
+    padding:25px;
+}
+
+}
